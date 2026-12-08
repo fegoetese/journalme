@@ -9,3 +9,5 @@ JournalMe is a journalling application that makes it easier for traders to log a
 -   React
 -   ExpressJS
 -   MongoDB
+
+Last updated: 12/08/2026
